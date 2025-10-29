@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=80", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "czml-jupyter"
+authors = [
+  { name="Mateusz Drwal", email="czmljupyter@mateuszdrwal.com" },
+]
+description = "Render Cesium in Jupyter Notebooks"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "czml3",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+urls = { Repository = "https://github.com/mateuszdrwal/czml-jupyter" }
+license = "MIT"
+license-files = ["LICENSE"]
+dynamic = ["version"]
+
+[tool.setuptools_scm]
